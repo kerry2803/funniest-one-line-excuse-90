@@ -2,7 +2,8 @@
 """Write the one-line excuse for the make.fun bounty to /output/entry.txt."""
 import os
 
-ENTRY = "My boss texted 'running late too' on Slack at 8:15, so I relaxed — then he walked in at 8:16."
+ENTRY = "The train doors closed on my bag strap at 8:47, so I commuted one stop as luggage."
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
@@ -15,6 +16,7 @@ def main():
     assert text.strip(), "entry is whitespace-only"
     assert "\n" not in text, "entry must be a single line"
     assert text == ENTRY, "entry mismatch on read-back"
+
 
 if __name__ == "__main__":
     main()
